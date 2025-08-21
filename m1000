@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>DayZ - Guia de Sobrevivência</title>
+  <style>
+    /* ===== Estilos globais ===== */
+    body {
+      font-family: 'Segoe UI', Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #121212;
+      color: #f5f5f5;
+      line-height: 1.6;
+    }
+
+    header {
+      background: url("https://cdn.akamai.steamstatic.com/steam/apps/221100/header.jpg") no-repeat center/cover;
+      color: #fff;
+      padding: 100px 20px;
+      text-align: center;
+      position: relative;
+    }
+    header::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: rgba(0,0,0,0.5); /* overlay para contraste */
+    }
+    header h1 {
+      position: relative;
+      font-size: 2.5em;
+      text-shadow: 2px 2px 6px #000;
+      z-index: 1;
+    }
+
+    nav {
+      background: #1f1f1f;
+      padding: 10px;
+      text-align: center;
+    }
+    nav ul {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+    }
+    nav a {
+      color: #ffcc00;
+      font-weight: bold;
+      text-decoration: none;
+    }
+    nav a:focus, nav a:hover {
+      text-decoration: underline;
+    }
+
+    main {
+      max-width: 1000px;
+      margin: auto;
+      padding: 20px;
+    }
+
+    section {
+      margin-bottom: 50px;
+      padding: 20px;
+      border-radius: 12px;
+      background: #1e1e1e;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.4);
+    }
+    section h2 {
+      color: #ffcc00;
+    }
+
+    figure {
+      margin: 20px 0;
+      text-align: center;
+    }
+    figure img {
+      max-width: 100%;
+      border-radius: 12px;
+    }
+    figcaption {
+      font-size: 0.9em;
+      margin-top: 8px;
+      color: #aaa;
+    }
+
+    /* Cards de dicas */
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 20px;
+    }
+    .card {
+      background: #2b2b2b;
+      padding: 16px;
+      border-radius: 10px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.5);
+    }
+
+    /* Formulário */
+    form label {
+      display: block;
+      margin-top: 12px;
+      margin-bottom: 4px;
+    }
+    form input, form textarea {
+      width: 100%;
+      padding: 10px;
+      border: none;
+      border-radius: 6px;
+      margin-bottom: 10px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: #1f1f1f;
+      font-size: 0.9em;
+      color: #aaa;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>DayZ - Guia de Sobrevivência</h1>
+  </header>
+
+  <nav aria-label="Navegação principal">
+    <ul>
+      <li><a href="#sobre">Sobre o Jogo</a></li>
+      <li><a href="#dicas">Dicas</a></li>
+      <li><a href="#cadastro">Cadastro</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <!-- Seção sobre -->
+    <section id="sobre">
+      <h2>O que é DayZ?</h2>
+      <figure>
+        <img src="https://tm.ibxk.com.br//2018/02/06/06130747719120.jpg?ims=1200x675" alt="Cena de jogadores explorando vilarejo em DayZ">
+        <figcaption>Exploração e sobrevivência em um mundo hostil.</figcaption>
+      </figure>
+      <p>
+        DayZ é um jogo de sobrevivência em mundo aberto, onde você deve lutar contra fome, sede, infectados e até outros jogadores.  
+        Cada decisão pode significar a diferença entre a vida e a morte em um ambiente hostil e imprevisível.
+      </p>
+    </section>
+
+    <!-- Seção de dicas -->
+    <section id="dicas">
+      <h2>Dicas de Sobrevivência</h2>
+      <div class="cards">
+        <div class="card">
+          <h3>Encontre água potável</h3>
+          <p>Priorize fontes de água limpa logo no início da partida.</p>
+        </div>
+        <div class="card">
+          <h3>Evite confrontos</h3>
+          <p>Conflitos desnecessários podem acabar rápido com sua jornada.</p>
+        </div>
+        <div class="card">
+          <h3>Estoques médicos</h3>
+          <p>Tenha sempre curativos, analgésicos e kits de primeiros socorros.</p>
+        </div>
+        <div class="card">
+          <h3>Armas de fogo</h3>
+          <p>Use apenas em último caso, pois chamam atenção de inimigos e infectados.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Seção de cadastro -->
+    <section id="cadastro" aria-label="Formulário de cadastro para novidades de DayZ">
+      <h2>Cadastre-se para receber novidades</h2>
+      <form>
+        <label for="nome">Nome:</label>
+        <input id="nome" type="text" name="nome" required>
+
+        <label for="email">Email:</label>
+        <input id="email" type="email" name="email" required>
+
+        <label for="msg">Mensagem:</label>
+        <textarea id="msg" name="msg" rows="4"></textarea>
+
+        <button type="submit">Enviar</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Fan Site de DayZ - Criado para estudo de acessibilidade</p>
+  </footer>
+</body>
+</html>
